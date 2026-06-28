@@ -1,5 +1,3 @@
-<img width="401" height="873" alt="image" src="https://github.com/user-attachments/assets/3cab34e0-3f16-4a67-93a9-e475ba1426da" />Aplikasi ini menggunakan setState().
-
 Alasan pemilihan setState():
 - Data tidak perlu dibagikan antar screen
 - Tidak memerlukan dependency tambahan
